@@ -46,17 +46,19 @@ c.	Win Probability of each hand played<br>
 5.	Create an algorithm that can give the user the optimal recommendation(raise, fold, call) and the most precise probability on winning and losing.<br>
 ### 1.3  Individual Contributions (Summary) <br>
 #### Project Manager: Yuko Takegoshi<br>
-Role: Coordinate communications within group, coordinate communications outside group<br>
-#### Phase 4 Lead:	Thomas Corea<br>
-Role:  Primary lead for Phase 4, making decisions for what requirements in phase 4 should become.<br>
-#### Phase 3 Lead:	Vanessa Redman<br>
-Role:  Primary lead for Phase 3, making decisions for what requirements in phase 3 should become.<br>
-#### Phase 2 Lead	Robert Edwards<br>
-Role:  Primary lead for Phase 2, making decisions for what requirements in phase 2 should become.<br>
-#### Tech Member - Co-lead Phase 3	Eli Cheek<br>
-Co-lead for Phase 3, since the hardest part of programming is the final 20% we will have multiple people able to collaborate on this phase.<br>
+Role: Coordinated communications within group, coordinated communications outside group<br>
 #### Phase 1 Lead	Keith Demoura<br>
-Primary lead for Phase 1, making decisions for what requirements in phase 1 should become.<br>
+Primary lead for Phase 1, made decisions for what requirements in phase 1 should become.<br>
+#### Phase 2 Lead	Robert Edwards<br>
+Role:  Primary lead for Phase 2, made decisions for what requirements in phase 2 should become.<br>
+#### Phase 3 Lead:	Vanessa Redman<br>
+Role:  Primary lead for Phase 3, made decisions for what requirements in phase 3 should become.<br>
+#### Tech Member - Co-lead Phase 3	Eli Cheek<br>
+Co-lead for Phase 3, since the hardest part of programming is the final 20% we had multiple people able to collaborate on this phase.<br>
+#### Phase 4 Lead:	Thomas Corea<br>
+Role:  Primary lead for Phase 4, made decisions for what requirements in phase 4 should become.<br>
+
+
 
 <br>
 

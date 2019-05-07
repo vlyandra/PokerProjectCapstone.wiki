@@ -12,7 +12,6 @@ Vanessa Redman <br>
 ***
 ### Table Contents
 Overview <br>
-Project Plan Overview <br>
 Project Plan <br>
 Requirements Specification <br>
 System Specification <br>

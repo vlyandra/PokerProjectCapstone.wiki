@@ -44,7 +44,7 @@ b.	Track how much is raised off each hand<br>
 c.	Win Probability of each hand played<br>
 4.	Create an application that functions as expected<br>
 5.	Create an algorithm that can give the user the optimal recommendation(raise, fold, call) and the most precise probability on winning and losing.<br>
-### 1.3  Individual Contributions <br>
+### 1.3  Individual Contributions (Summary) <br>
 <br>
 
 

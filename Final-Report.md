@@ -26,9 +26,6 @@ Conclusions <br>
 Including summary of individual contributions
 
 ***
-### Project Plan Overview
-
-***
 ### Project Plan
 
 ***

@@ -66,6 +66,15 @@ Role:  Primary lead for Phase 4, made decisions for what requirements in phase 4
 ***
 ### Project Plan
 
+Team 1's plan consists of designing a poker probability calculator where the user is able to select different playing cards to calculate odds of winning. The team's original goal was to create a basic GUI that consists of multiple JComboxBoxes where the user can select different cards. The GUI would then take the cards and process them through a ranking system that populates a winning percentage on a table in the main GUI. <br>
+<br>
+As the weeks progressed and team discussed how the calculator should look and function and from these discussions the final product was designed. The team decided that a culmination of three JFrames would work best. First would be the welcome frame, this would introduce the user to what the primary function of the program was. The welcome frame displays a title of the project as well as the creators that developed it. The user will be able to click one of two JButtons, go to database or go to calculator. <br>
+<br>
+If the user selects the poker calculator button, the next JFrame will load onto the screen. At this point the user will be able to select how many players are at the poker table. This will allow the player panels to unlock so that the user can select the cards to calculate. Each player panel has four JComboBoxes, two are used to select the suit of the cards they want to select and the other two are used to select the numbers on the cards. This was broken into two separate drop down boxes so that the user does not have to scroll through many cards to find the one card they are looking for. Once the user has selected the cards they want for all players, the user should then add in the five additional cards in the middle of the table. These consist of three flop cards, one turn card and one river card. As the user starts to select cards within the player panels, the winning percentage will be displayed on the table to the left. This table will update as the user adds in the five additional table cards. At the end of the game, the winning percentages will be updated into the database so the user can review at a later time. <br>
+<br>
+The database will be the tracking method for all previous games while the program stays open. At any point, the user can press the JButton labeled "poker database" to go to the database frame. This will be populated with all of the games that the user has played while the program is still running. The user can look over the database to see when the odds started to shift. This should give the user a better insight on how to play certain hands when playing in real life. From this frame, the user can go back to the poker calculator or delete a single game or clear the database. <br>
+<br>
+
 ***
 ### Requirements Specification
 

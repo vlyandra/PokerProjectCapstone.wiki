@@ -84,7 +84,9 @@ Software Specification:<br>
 The application will be created using Java JDK 8.0 or higher and supports Linux Mint, and Ubuntu, Windows 10 Os and Mac OSX High Sierra, and Mojave.
 ***
 ### User's Guide
-
+Entering the Users Cards
+In-order to enter the users hand. The end-user must use the jcombo box and enter the rank and suit he has and push the add button to add that card. The user can only add two cards at most. 
+Entering the Opponents Cards
 ***
 ### Test Plan and Results
 

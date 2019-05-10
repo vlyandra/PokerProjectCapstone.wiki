@@ -79,7 +79,8 @@ The database will be the tracking method for all previous games while the progra
 ### Requirements Specification
  Hardware Specification:
 The application will run on most MAC or PC hardware computer.Processor Speed: 1.6 GhzRam Requirement: 1GB2.2 
-Software Specification:
+Software Specification:<br>
+<br>
 The application will be created using Java JDK 8.0 or higher and supports Linux Mint, and Ubuntu, Windows 10 Os and Mac OSX High Sierra, and Mojave.
 ***
 ### User's Guide

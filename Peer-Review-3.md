@@ -20,7 +20,7 @@ The following are the Rules of Engagement given for the Peer Review:<br>
 * If the review was done verbally, have someone from the team capture the minutes or action items from the verbal review and submit it along with the Test Plan.<br>
 <br>
 Week 6 (Phase 2) Goals (4/22/19 - 4/28/19): <br>
-In the original Project Plan, this was going to be for creating a separate Blackjack algorithm.  Eventually this changed to continue to work on the poker algorithms and to get the database working.  This was discussed in the Slack application which was the primary mode of communication for the team.  All phases after Phase 1 included "working on coding issues".  Some of the other goals with the week included expanding the GUI functionality, adding functionality to the database queries and integrate them into classes (Takegoshi).  The tech lead for Phase 2 was Robert Edwards.  <br>
+In the original Project Plan, this was going to be for creating a separate Blackjack algorithm.  Eventually this changed to continue to work on the poker algorithms and to get the database working.  This was discussed in the Slack application which was the primary mode of communication for the team.  All phases after Phase 1 included "working on coding issues".  Some of the other goals with the week included expanding the GUI functionality, adding functionality to the database queries and integrate them into classes.  The tech lead for Phase 2 was Robert Edwards.  <br>
 <br>
 Summary of work for Phase 2: <br>
 Some members reporting getting compiling errors on 4/25. Keith DeMoura committed to work on the buttons for the GUI.  Thomas Corea submitted a commit in GitHub on the "poker evaluation portion of the probability".  On 4/26, Robert Edwards reported his progress on cleaning up the code in order to simplify additions to the GUI.  Yuko Takegoshi reported on her intent to "expand the database connection class to wrap different kinds of SQL queries, and maybe start integrating them into classes that need them".  Eli Cheek declared his goal of working on table sizing for the histories listing.  Vanessa Redman assisted Thomas Corea in implementing the probability strategy based on a chart system. On 4/27, Thomas Corea reported creating the hand evaluation process with junit tests for each function, with the help of Vanessa Redman.  A note was made by Yuko Takegoshi that error handling will have to be a revolving TODO.  On 4/28, a resizing error was reported when running the program and adding a player.<br>
@@ -52,5 +52,25 @@ An additional pull request was completed for the conflict resolution needed from
 <br>
 4/28/19:  GUI changes and Data saving by Eli Cheek.  <br>
 One commit was submitted to change 3 files.  The Calculator Panel was reworked.  Adding additional players was restricted to Combobox.  Modifications to the diary entry method were made to in order to convert table data into strings.  Code was added to the database, with a note that additional coding was needed for populating the history.  Yuko Takegoshi reviewed the request and merged to the master, with suggestions for future adjustments.<br>
+<br>
+Week 7 (Phase 3) Goals (4/29 - 5/5):<br>
+In the original project plan, Phase 3 was dedicated to putting everything together and dealing with editing issues.  Vanessa Redman and Eli Cheek were co-Tech Leads for this phase because it was estimated the most work would be completed in this week.  <br>
+<br>
+Summary of work for Phase 3:<br>
+On 5/1, Eli Cheek identified work needed in the probability section and the database.  He also suggested a different layout manager, such as Spring.  Thomas Corea declared working on "setting up the probability percentages of winning by using the poker odds chart" provided by Vanessa Redman.  Yuko Takegoshi suggested working on error handling with friendly error messaging and options for the user to escape.  <br>
+<br>
+A question was raised about database connections/error catching and how to handle errors in an integrated database by Robert Edwards.  Yuko Takegoshi explained that potential for SQLExceptions, such as data type mismatch and database transaction issues.  Additional suggestions were made about error logging for debugging.  It was re-iterated that error handling was needed everywhere.  Robert Edwards volunteered to add error checking to DBConnection and card selecting.  He also suggested the addition of a text file detailing timestamp, exeception, and message.  On 5/2, Robert Edwards updated the error handling discussion with a theory of using a Logger and file handler to print a log file for error checking.  He was still working on an overwrite issue before submitting a pull request.<br>
+<br>
+Pull Requests for Phase 3:<br>
+Two pull requests were submitted for Week 7.<br>
+<br>
+5/1/19:  Database Integration into Classes by Yuko Takegoshi.<br>
+4 commits were submitted, changing 9 files.  Use of DbUtils was implemented for ease of use.  Methods were added to Player, Game and Hand for getting and setting up the database.  Additional modifications were made to update the code to style guide rules.  Notes were made regarding missing functionality in places and the need for more testing and javadoc comments.  Eli Cheek reviewed, approved, and merged the changes to master on 5/1.<br>
+<br>
+5/1/19:  Basic Setup for Database Connections by Eli Cheek.  <br>
+This pull request was made referencing the previous database integration pull request.  All of the data types were changed to work with the database changes from the previous pull request.  Changes were also made to the Comboboxes to hold the enumerations of the the rank and suit classes.  Two methods were created to handle the writing and reading of the database:  "Writing:PokerPanel.addDiaryEntry(), Reading:PokerHistory.addData()".  Yuko Takegoshi reviewed and commented on some style conflicts, and suggested some modifications, such as using data structures and loops.  There was concern about the number of lines of code and the need to potentially consolidate and simplify.  This pull request is currently still open.<br>
+<br>
+5/2/19:  Integration of PokerChart Class to be used with Poker Evaluator class by Thomas Corea.<br>
+This pull request includes 6 commits, changing 6 files.  The PokerChart class has the most common poker odds in the game.  "The poker calculator gets information from the user about its hand and community board and tries to then calculate the probability using outs, loss, and unknowns and turning it into a ratio and then converts that into a percentage which is our output. The Tostring method will have output, but must call calculations method to get it."  Yuko Takegoshi reviewed the pull request and made some style suggestions as well as asked clarifying questions for additional adjustments that were necessary.  A version conflict was also discovered, but later resolved.  Yuko Takegoshi approved and merged to master on 5/9.<br>
 
 

@@ -72,5 +72,13 @@ This pull request was made referencing the previous database integration pull re
 <br>
 5/2/19:  Integration of PokerChart Class to be used with Poker Evaluator class by Thomas Corea.<br>
 This pull request includes 6 commits, changing 6 files.  The PokerChart class has the most common poker odds in the game.  "The poker calculator gets information from the user about its hand and community board and tries to then calculate the probability using outs, loss, and unknowns and turning it into a ratio and then converts that into a percentage which is our output. The Tostring method will have output, but must call calculations method to get it."  Yuko Takegoshi reviewed the pull request and made some style suggestions as well as asked clarifying questions for additional adjustments that were necessary.  A version conflict was also discovered, but later resolved.  Yuko Takegoshi approved and merged to master on 5/9.<br>
+<br>
+Week 8 (Phase 4) Goals (5/6 - 5/12):
+This phase encompasses final testing before the submission of the finished projected.  Thomas Corea was the tech lead for this phase.  <br>
 
+Summary of work for Phase 4:<br>
+<br>
+Pull Requests for Phase 4:<br>
+5/9/19:  Correcting Straight Flush Logic by Yuko Takegoshi.<br>
+This pull request involves 1 commit, changing 2 files.  The straight flush logic has been found to be incorrect.  An error was found in which a straight and a flush was available, but not a straight flush.  <br>
 

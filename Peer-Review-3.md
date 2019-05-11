@@ -77,6 +77,7 @@ Week 8 (Phase 4) Goals (5/6 - 5/12):
 This phase encompasses final testing before the submission of the finished projected.  Thomas Corea was the tech lead for this phase.  <br>
 
 Summary of work for Phase 4:<br>
+Robert Edwards worked on code to "actually read from the comboboxes and use the selections to point to a card" as well as created a PokerCalculator object for distinguishing hands.  A review of previous pull requests was requested to guarantee that duplicate work was not being done.  Discussions were started by Vanessa Redman on documentation requirements as well as Peer Review 3 and Final Report were created in the wiki portion of GitHub for shared and group editing capabilities.  Required items were added to the Final Report as headers so as not to be forgotten.  The details of the report was started by Vanessa Redman with early additions made by Keith DeMoura and Thomas Corea.  Robert Edwards raised a questions about assigned values from the Comboboxes, which started a conversation about some possible conflicts with other classes.<br>
 <br>
 Pull Requests for Phase 4:<br>
 5/9/19:  Correcting Straight Flush Logic by Yuko Takegoshi.<br>

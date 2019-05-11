@@ -19,3 +19,4 @@ The following are the Rules of Engagement given for the Peer Review:<br>
 * Have each reviewer submit their comments to a single person on your team (e.g. Project Manager or Team Lead). This person becomes responsible for collecting the comments and consolidating them into a single document which can be shared with the person whose work is being reviewed (raw form is fine). This document is also the document that gets submitted for the Peer Review grade.<br>
 * If the review was done verbally, have someone from the team capture the minutes or action items from the verbal review and submit it along with the Test Plan.<br>
 <br>
+Week 6 Goals <br>

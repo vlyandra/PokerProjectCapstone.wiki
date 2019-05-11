@@ -19,4 +19,8 @@ The following are the Rules of Engagement given for the Peer Review:<br>
 * Have each reviewer submit their comments to a single person on your team (e.g. Project Manager or Team Lead). This person becomes responsible for collecting the comments and consolidating them into a single document which can be shared with the person whose work is being reviewed (raw form is fine). This document is also the document that gets submitted for the Peer Review grade.<br>
 * If the review was done verbally, have someone from the team capture the minutes or action items from the verbal review and submit it along with the Test Plan.<br>
 <br>
-Week 6 Goals <br>
+Week 6 (Phase 2) Goals (4/21/19) <br>
+In the original Project Plan, this was going to be for creating a separate Blackjack algorithm.  Eventually this changed to continue to work on the poker algorithms and to get the database working.  This was discussed in the Slack application which was the primary mode of communication for the team.  All phases after Phase 1 included "working on coding issues".  Some of the other goals with the week included expanding the GUI functionality, adding functionality to the database queries and integrate them into classes (Takegoshi).  The tech lead for Phase 2 was Robert Edwards.  <br>
+<br>
+Summary of work for Phase 2: <br>
+Some members reporting getting compiling errors on 4/25. 

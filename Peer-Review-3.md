@@ -1,4 +1,4 @@
-### CMSC 495 Poker Project <br>
+# CMSC 495 Poker Project <br>
 ## Peer Review 2 <br>
 ## April 21, 2019 Meeting <br>
 <br>

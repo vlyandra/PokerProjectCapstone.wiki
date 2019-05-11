@@ -1,6 +1,6 @@
 # CMSC 495 Poker Project <br>
-## Peer Review 2 <br>
-## April 21, 2019 Meeting <br>
+## Peer Review 3 <br>
+## May 12, 2019 Meeting <br>
 <br>
 Reviewers:<br>
 Vanessa Redman<br>
@@ -30,11 +30,27 @@ As explained in Peer Review 2, he source code has been properly version controll
 <br>
 Pull Request Summaries:<br>
 4/25/19:  Update PokerCalculator.java by Thomas Corea.  <br>
+One commit was submitted to file PokerCalculator.java.  Yuko Takegoshi conducted the initial review and made suggestions to using the Google Java Style Guide, brace style, and Javadoc comments.  The pull request was closed on 4/27.<br>
+<br>
 4/27/19:  Poker Game by Robert Edwards.  <br>
+3 commits were submitted under this pull request, affecting a total of 54 files.  Most of those file were the .jpg files of each card.  Specifically, Robert "added a Deck class to simulate a deck of cards using a stack".  A new GameMain class was also added to eventual merge with the current Game class.  The game could now check for most poker hands, but additional checks needed to be created for a full house and straight flush.  The line of code pointing to the the card directory was also needed as future change.  Yuko Takegoshi acknowledged the additions but deferred review until after additional GUI functionality was implemented.  The pull request was closed on 4/27.<br>
+<br>
 4/27/19:  Edited GUI Frames by Keith DeMoura.  <br>
+One commit was submitted, affecting 11 file changes.  Corrections were made to the GUI frames, including adding authors, sizing, and formatting, with a note that alignment of the Welcome Screen would be needed in the future.  Yuko Takegoshi reviewed and approved the changes, merging the changes to master on 4/27.<br>
+<br>
 4/27/19:  Added SQL query wrappers to DBConnection by Yuko Takegoshi.  <br>
+One commit was submitted, affecting 3 files.  The changes included adding query wrappers to simplify executing SQL queries in the application.  Specifically, these wrappers were for SELECT, INSERT, CREATE, UPDATE, and DELETE queries.  The pull request was reviewed and approved by Eli Cheek.  Yuko Takegoshi merged the changes with master on 4/28.<br>
+<br>
 4/27/19:  Completed hand evaluation and testing completed by Thomas Corea.  <br>
+This pull request consisted of 5 commits involving two file changes.  The hand evaluation process was completed, which will help with accurate percentages after the addition of the ratio chart.  The Junit tests were also included showing the evaluation process is functional and accurate.  Yuko Takegoshi reviewed and conflicts were discussed.  Corrections were made by Thomas Corea on 4/27 and he closed the pull request on 5/4.<br>
+<br>
 4/27/19:  Patch 1, conflicts removed by Thomas Corea.  <br>
+An additional pull request was completed for the conflict resolution needed from the previous pull request.  This involved 4 commits, changing one file.  Yuko Takegoshi reviewed and minor adjustments were made before it was merged with master on 4/28.<br>
+<br>
 4/27/19:  GUI Sharpening by Eli Cheek.  <br>
+3 commits were submitted, changing 5 files.  The GUI was modified to have two panels.  One of the panels were for static control buttons, and the other was changed for viewing.  These were reviewed, approved, and merged to master by Yuko Takegoshi on 4/28.<br>
+<br>
 4/28/19:  GUI changes and Data saving by Eli Cheek.  <br>
+One commit was submitted to change 3 files.  The Calculator Panel was reworked.  Adding additional players was restricted to Combobox.  Modifications to the diary entry method were made to in order to convert table data into strings.  Code was added to the database, with a note that additional coding was needed for populating the history.  Yuko Takegoshi reviewed the request and merged to the master, with suggestions for future adjustments.<br>
+
 

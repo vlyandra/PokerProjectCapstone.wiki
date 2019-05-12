@@ -228,6 +228,22 @@ Robert Edwards worked on code to "actually read from the comboboxes and use the 
 Pull Requests for Phase 4:<br>
 5/9/19: Correcting Straight Flush Logic by Yuko Takegoshi.<br>
 This pull request involves 1 commit, changing 2 files. The straight flush logic has been found to be incorrect. An error was found in which a straight and a flush was available, but not a straight flush.<br>
+<br>
+5/11/19:  Variables setup, Layout Manager Changed by Eli Cheek.  <br>
+The PokerPanel was corrected to properly access the hand, game, player, rank, and suit classes.  A note was made to check the correctness in the makeDiaryEntry() method accessing the database.  An issue that uncovered with the hand constructor in the playerPanelFactory and the array of cards, as well as the need to look at the container holding the panel.  The gridbadLayout manager was removed and changed to Spring.  Yuko Takegoshi reviewed, approved, and merged the commit, affecting four changed files.<br>
+<br>
+5/11/19:  Allow for saving games in the database by Yuko Takegoshi.  <br>
+A GUI refractor/redesign was requested to allow for the addition and removal of players.  This was 3 commits to change 20 files.  It corrected an issue with PokerPanel collecting game data, which fixed the saving to the database.  Other notes of future work included error handling things like 0 players (which should not be possible) and some calculation functionality.  Keith DeMoura reviewed and approved, with Robert Edwards also reviewing.  Yuko Takegoshi merged to master on 5/12.<br>
+<br>
+5/12/19:  Logger by Robert Edwards.  <br>
+A logger was added to the main Start class and the PokerPanel class.  A logger was attempted to other classes but there were issues with "creating multiple log files with the same name when class constructors are called multiple times".  The request involved 3 commits, changing 5 files.  <br>
+<br>
+5/12/19:  Make a button to clear the form by Yuko Takegoshi.  <br>
+This request involved a clear form that reset the form (previously it did not correctly reset the form).  Additional refractoring was also made.  This request was one commit with changes to one file.  Robert Edwards reviewed and approved the pull request, with Yuko Takegoshi merging to master on 5/12.<br>
+<br>
+5/12/19:  Populate the history panel with games and game details by Yuko Takegoshi. <br>
+Additional adjustments, enabling the addition of players and cards, save games, and review games in the history panel.  This pull request was 5 commits, changing 14 files.  Keith DeMoura reviewed and Eli Cheek added two commits which updated the table column widths, and a change to the toString() for display name corrections.  Yuko Takegoshi admin merged to master on 5/12.<br>
+<br>
 
 ***
 ### Conclusions

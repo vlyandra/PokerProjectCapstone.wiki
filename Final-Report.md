@@ -228,6 +228,7 @@ Robert Edwards worked on code to "actually read from the comboboxes and use the 
 Pull Requests for Phase 4:<br>
 5/9/19: Correcting Straight Flush Logic by Yuko Takegoshi.<br>
 This pull request involves 1 commit, changing 2 files. The straight flush logic has been found to be incorrect. An error was found in which a straight and a flush was available, but not a straight flush.<br>
+
 ***
 ### Conclusions
 including lessons learned, design strengths, limitations and suggestions for future improvement

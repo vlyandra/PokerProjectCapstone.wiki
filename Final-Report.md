@@ -88,7 +88,8 @@ Entering the Users Cards
 In-order to enter the users hand. The end-user must use the jcombo box and enter the rank and suit he has and push the add button to add that card. The user can only add two cards at most. 
 Entering the Opponents Cards
 
-- Copied from user guide google doc (needs to be updated and more user friendly)
+- Copied from user guide google doc (needs to be updated and more user friendly) <br>
+
 Quick Start
 Double click the PokerCalculator.jar file to open and start the program
 Enter the cards in your hand

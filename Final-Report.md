@@ -88,7 +88,7 @@ Summary: <br>
 In order for the Poker Calculator to run efficiently and effectively, the user needs to make sure all requirements listed above are in place before starting the program.<br>
 <br>
 Welcome Screen: <br>
-The Welcome Screen is the home page for the Poker Calculator. Upon running the program, the welcome screen will be displayed. This is where the authors of the project, as well as the button directory are placed to navigate through the program. Clicking the "Go to Poker Calculator" button will bring you to the Poker table. This is where the user can enter in the cards selected for up to 8 players as well as the tables hand. Clicking on the "Go to Poker Database" button will bring you to the database of all stored games. Initially this will be blank as no hands have yet to be played. <br>
+The Welcome Screen is the home page for the Poker Calculator. Upon running the program, the welcome screen will be displayed. This is where the authors of the project, as well as the button directory are placed to navigate through the program. Clicking the "Go to Poker Calculator" button will bring you to the Poker table. This is where the user can enter in the cards selected for up to 8 players as well as the tables hand. Clicking on the "Go to Poker Database" button will bring you to the database of all stored games. Initially this will be blank as no hands have yet to be played. The database will store all games even after the program is closed.<br>
 <br>
 Poker Table: <br>
 Adding/removing players to the game: <br>
@@ -108,7 +108,13 @@ Once all information has been added to the database, you can select new cards wi
 <br>
 Poker Database:<br>
 Understanding the database:<br>
-When a game is saved to the database, a table with seven columns will be displayed. The columns listed are: player number, date/time of the game, player hand, flop, turn, river cards and finally the result of the hand. The first column displays the players name, this shows which player was competing in the game. The date and time column are used for the purpose of tracking which players played during certain games and gives a reference to what the outcome was for certain games. Player hand will display which cards were selected for that player within their player frame, these do not include the five table cards. The flop, turn and river cards will show which cards were selected for the table cards. Reminder that the flop contains three cards while the turn and river cards contain one each. Finally the results will display the winner of the game.<br>
+When a game is saved to the database, all of the components of that game will be saved. A table will display the date of when the game was saved to the database, as well of the three flop cards, turn card and river card. The two buttons at the end are clickable ad will perform one of two functions. The "view details" button will bring up an additional window that shows the details of the hand selected and the "delete" button will ask if you would like to delete the hand selected. The table will be listed in descending order so that the newest entry will be at the top of the list.<br>
+<br>
+Viewing the details of a game:<br>
+When viewing the details of a game, a six column table will display. Each row of the table represents a player that was active during the game. The number displayed in each of these columns gives the win percentage at each phase of the game. Hand will display the win percentage at the time of just the hand, these do not include the five table cards. The flop, turn and river cards will show which cards were selected for the table cards. The win percentage will also change as the stages progress from the hand, flop, turn and river card.<br>
+<br>
+Deleting an entry from the database:<br>
+If you find that one of the entries that was calculated was entered incorrectly, the delete button on the far right will erase the entry from the database. This will produce a JOptionsPane and ask if you want to delete this entry from the database. If "No" is selected, you will be brought back to the database screen. If "Yes" is selected the entry will be removed from the database. If an entry is removed, it cannot be recovered and must be entered back in.
 ***
 ### Test Plan and Results
 
@@ -222,30 +228,12 @@ This pull request was made referencing the previous database integration pull re
 This pull request includes 6 commits, changing 6 files. The PokerChart class has the most common poker odds in the game. "The poker calculator gets information from the user about its hand and community board and tries to then calculate the probability using outs, loss, and unknowns and turning it into a ratio and then converts that into a percentage which is our output. The Tostring method will have output, but must call calculations method to get it." Yuko Takegoshi reviewed the pull request and made some style suggestions as well as asked clarifying questions for additional adjustments that were necessary. A version conflict was also discovered, but later resolved. Yuko Takegoshi approved and merged to master on 5/9.<br>
 <br>
 Week 8 (Phase 4) Goals (5/6 - 5/12): This phase encompasses final testing before the submission of the finished projected. Thomas Corea was the tech lead for this phase. <br>
-<br>
 Summary of work for Phase 4:<br>
 Robert Edwards worked on code to "actually read from the comboboxes and use the selections to point to a card" as well as created a PokerCalculator object for distinguishing hands. A review of previous pull requests was requested to guarantee that duplicate work was not being done. Discussions were started by Vanessa Redman on documentation requirements as well as Peer Review 3 and Final Report were created in the wiki portion of GitHub for shared and group editing capabilities. Required items were added to the Final Report as headers so as not to be forgotten. The details of the report was started by Vanessa Redman with early additions made by Keith DeMoura and Thomas Corea. Robert Edwards raised a questions about assigned values from the Comboboxes, which started a conversation about some possible conflicts with other classes.<br>
 <br>
 Pull Requests for Phase 4:<br>
-<br>
 5/9/19: Correcting Straight Flush Logic by Yuko Takegoshi.<br>
 This pull request involves 1 commit, changing 2 files. The straight flush logic has been found to be incorrect. An error was found in which a straight and a flush was available, but not a straight flush.<br>
-<br>
-5/11/19:  Variables setup, Layout Manager Changed by Eli Cheek.  <br>
-The PokerPanel was corrected to properly access the hand, game, player, rank, and suit classes.  A note was made to check the correctness in the makeDiaryEntry() method accessing the database.  An issue that uncovered with the hand constructor in the playerPanelFactory and the array of cards, as well as the need to look at the container holding the panel.  The gridbadLayout manager was removed and changed to Spring.  Yuko Takegoshi reviewed, approved, and merged the commit, affecting four changed files.<br>
-<br>
-5/11/19:  Allow for saving games in the database by Yuko Takegoshi.  <br>
-A GUI refractor/redesign was requested to allow for the addition and removal of players.  This was 3 commits to change 20 files.  It corrected an issue with PokerPanel collecting game data, which fixed the saving to the database.  Other notes of future work included error handling things like 0 players (which should not be possible) and some calculation functionality.  Keith DeMoura reviewed and approved, with Robert Edwards also reviewing.  Yuko Takegoshi merged to master on 5/12.<br>
-<br>
-5/12/19:  Logger by Robert Edwards.  <br>
-A logger was added to the main Start class and the PokerPanel class.  A logger was attempted to other classes but there were issues with "creating multiple log files with the same name when class constructors are called multiple times".  The request involved 3 commits, changing 5 files.  <br>
-<br>
-5/12/19:  Make a button to clear the form by Yuko Takegoshi.  <br>
-This request involved a clear form that reset the form (previously it did not correctly reset the form).  Additional refractoring was also made.  This request was one commit with changes to one file.  Robert Edwards reviewed and approved the pull request, with Yuko Takegoshi merging to master on 5/12.<br>
-<br>
-5/12/19:  Populate the history panel with games and game details by Yuko Takegoshi. <br>
-Additional adjustments, enabling the addition of players and cards, save games, and review games in the history panel.  This pull request was 5 commits, changing 14 files.  Keith DeMoura reviewed and Eli Cheek added two commits which updated the table column widths, and a change to the toString() for display name corrections.  Yuko Takegoshi admin merged to master on 5/12.<br>
-<br>
 
 ***
 ### Conclusions

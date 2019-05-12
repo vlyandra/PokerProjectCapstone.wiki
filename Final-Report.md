@@ -252,3 +252,6 @@ Yuko Takegoshi<br>
 Thomas Corea<br>
 I have gained a lot of experience in working in a group and collaborating. I learned the basics of Github and had alot of help from team mates in getting this project done. Also, I learned to use google hangout, github, and slacker as way to communicate and implement software projects. When our team were able to get together and discuss our issues, and goals I was able to have better direction and understanding of what was needed. Being able to work on a software project and to actually work as a team is something im proud of doing. <br>
 <br>
+Vanessa Redman<br>
+The online working group was a wake up call to me.  The dynamic of a group project that is entirely virtual is quite different than one with a physical presence.  Whereas in the past I might have been annoyed at this construct (because I found it unrealistic), I realize this is how many working groups operate in the community, and there is little room for failure.  We must find ways to make these groups work because this is the future.  Much of what I consider to be my skills in a group environment are heavily drawn from body language and audience analysis-- things that I can't "see" in the same way through text or a phone call.  Finding ones place in a group when you are not a primary member (such as a non-coder) increases those challenges.  <br>
+<br>

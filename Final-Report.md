@@ -93,18 +93,18 @@ Entering the Opponents Cards
 ***
 ### Design and Alternate Design
 Entity Relationship Model: <br>
-![](https://imgur.com/M8JWfiF)
+![EMR](https://imgur.com/M8JWfiF)
 <br>
 This is the ERM of our teams design flow. The ERM displays how the different entities of the program communicate with each other.
 <br>
 DB Model: <br>
-![](https://imgur.com/C1nedcP)
+![DB Model](https://imgur.com/C1nedcP)
 <br>
 The database will be an embedded HyperSQL database, connected to the application through JDBC.
 <br>
 <br>
 Class Diagram: <br>
-![](https://imgur.com/yPp5cSS)
+![Updated UML Diagram](https://imgur.com/RxOAX5r)
 <br>
 The class diagram
 <br>

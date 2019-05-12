@@ -107,11 +107,11 @@ The database will be an embedded HyperSQL database, connected to the application
 Class Diagram: <br>
 ![Updated UML Diagram](https://imgur.com/RxOAX5r)
 <br>
-The class diagram
+The class diagram was updated for accuracy to the most recent program
+<br>
 <br>
 User Test Flow:<br>
-![](https://imgur.com/dKBCOT0)
-
+![User Test Flow Diagrams](https://imgur.com/dKBCOT0)
 <br>
 These user test flows were developed during the design of the program. The first test flow shows how a user can add cards to their game. The second image shows how to clear a hand and start over. This test case was chosen as not an item to implement since the team decided to use two JComboBoxes instead of confirming a card to implement into the hand. This decision added more user control and allowed the user to not have to start from scratch. The third image shows how the user can delete a single history item that was placed within the database.
 <br>

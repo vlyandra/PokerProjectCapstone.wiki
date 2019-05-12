@@ -73,49 +73,42 @@ As the weeks progressed and team discussed how the calculator should look and fu
 If the user selects the poker calculator button, the next JFrame will load onto the screen. At this point the user will be able to select how many players are at the poker table. This will allow the player panels to unlock so that the user can select the cards to calculate. Each player panel has four JComboBoxes, two are used to select the suit of the cards they want to select and the other two are used to select the numbers on the cards. This was broken into two separate drop down boxes so that the user does not have to scroll through many cards to find the one card they are looking for. Once the user has selected the cards they want for all players, the user should then add in the five additional cards in the middle of the table. These consist of three flop cards, one turn card and one river card. As the user starts to select cards within the player panels, the winning percentage will be displayed on the table to the left. This table will update as the user adds in the five additional table cards. At the end of the game, the winning percentages will be updated into the database so the user can review at a later time. The winning percentages are based off a poker probability chart and using that chart will help determine the outs. Thus, through ratio processing and converting that into percentages gives the user the winning probability. <br>
 <br>
 The database will be the tracking method for all previous games while the program stays open. At any point, the user can press the JButton labeled "poker database" to go to the database frame. This will be populated with all of the games that the user has played while the program is still running. The user can look over the database to see when the odds started to shift. This should give the user a better insight on how to play certain hands when playing in real life. From this frame, the user can go back to the poker calculator or delete a single game or clear the database. <br>
-<br>
 
 ***
 ### Requirements Specification
  Hardware Specification:
-The application will run on most MAC or PC hardware computer.Processor Speed: 1.6 GhzRam Requirement: 1GB2.2 
+The application will run on most MAC or PC hardware computer.Processor Speed: 1.6 GhzRam Requirement: 1GB 2.2 
 Software Specification:<br>
 <br>
 The application will be created using Java JDK 8.0 or higher and supports Linux Mint, and Ubuntu, Windows 10 Os and Mac OSX High Sierra, and Mojave.
+
 ***
 ### User's Guide
-Entering the Users Cards
-In-order to enter the users hand. The end-user must use the jcombo box and enter the rank and suit he has and push the add button to add that card. The user can only add two cards at most. 
-Entering the Opponents Cards
-
-- Copied from user guide google doc (needs to be updated and more user friendly) <br>
-
-Quick Start
-Double click the PokerCalculator.jar file to open and start the program
-Enter the cards in your hand
-Select and enter the flop, turn, and river cards
-Click the “Calculate” button to show win probabilities
-Click “New Hand” to reset and start entering cards for a new game
-
-Entering the User’s Cards 
-Using the drop down menus, select the card suit and card number for both cards in your hand.
-
-Entering your opponent’s cards
-Select the card suit and card numbers from the dropdown menus for each opponent.
-Entering Community Cards
-Using the dropdown menus, select the card suit and card numbers for the flop, turn, and river cards.
-Displaying the probability
-At any point, click “Calculate” to display your win probability.
-
-To Reset
-Click “New Game” to reset the state and save the previous game.
-
-Viewing History
-Click the “History” tab to view your past hands and results.
-
-Deleting Previous Hands
-In the “History” tab, select the game to delete and click “Delete.”
-
+Summary: <br>
+In order for the Poker Calculator to run efficiently and effectively, the user needs to make sure all requirements listed above are in place before starting the program.<br>
+<br>
+Welcome Screen: <br>
+The Welcome Screen is the home page for the Poker Calculator. Upon running the program, the welcome screen will be displayed. This is where the authors of the project, as well as the button directory are placed to navigate through the program. Clicking the "Go to Poker Calculator" button will bring you to the Poker table. This is where the user can enter in the cards selected for up to 8 players as well as the tables hand. Clicking on the "Go to Poker Database" button will bring you to the database of all stored games. Initially this will be blank as no hands have yet to be played. <br>
+<br>
+Poker Table: <br>
+Adding/removing players to the game: <br>
+In order to add players into the game, you must click on the "Add player" button in the player frame. This will add the player to the game and all cards for the players selected will be added to the database. If you choose to remove a player from the current game, press the "Remove player" button. This will remove the player from the current game and any cards that were previously entered will be reset. <br>
+<br>
+Adding cards to a players hand:<br>
+In order to add cards to players hand, you must first add the player to the game. Once the player is added, you will have a total of four mini directories to select options from. Each card has two options that will need to be selected. First will be the card number and second is the cards suit. Each selection must be made in the same row, this is how the system will match card number with the corresponding suit. <br>
+<br>
+Adding cards to the table:<br>
+The table is where the cards for the flop, turn and river cards are selected. The flop requires three cards to be chosen, these cards are listed from left to right. Just as with the players hand, each card has two selections that must be made for both card number and suit. The turn and river cards are just below the flop cards and only require one card entry each. These cards are not removable as every game of poker must incorporate all five cards in order to win. <br>
+<br>
+Add the current game to the database:<br>
+Once all cards have been selected, the user must add the cards to the database. The database is where all of the previous games will be stored to be viewed at a later time. Once all cards are added to the game, which includes all players cards and table cards, the user can press the "Save to Database" button. This will take all of the information from the game and store it to the database. At this point you can either select new cards or clear the table for a new game.<br>
+<br>
+Starting a new game:<br>
+Once all information has been added to the database, you can select new cards with the same amount of players or you can press the "Clear Form" button. The clear form button will reset the game. This allows for the ability to reset all cards and players with one click of a button instead of having to click remove on all players or reset all the table cards by hand. This will not erase any data that has been saved in the database, it will only reset the table for a new game.<br>
+<br>
+Poker Database:<br>
+Understanding the database:<br>
+When a game is saved to the database, a table with seven columns will be displayed. The columns listed are: player number, date/time of the game, player hand, flop, turn, river cards and finally the result of the hand. The first column displays the players name, this shows which player was competing in the game. The date and time column are used for the purpose of tracking which players played during certain games and gives a reference to what the outcome was for certain games. Player hand will display which cards were selected for that player within their player frame, these do not include the five table cards. The flop, turn and river cards will show which cards were selected for the table cards. Reminder that the flop contains three cards while the turn and river cards contain one each. Finally the results will display the winner of the game.<br>
 ***
 ### Test Plan and Results
 

@@ -120,7 +120,9 @@ These user test flows were developed during the design of the program. The first
 
 ***
 ### Development History
+Post Peer reviews here as these give our timelines of what happened
 
 ***
 ### Conclusions
 including lessons learned, design strengths, limitations and suggestions for future improvement
+- Each person should right a quick one paragraph conclusion so we have everyone's input. This can even be identical to the weekly discussion board from this week

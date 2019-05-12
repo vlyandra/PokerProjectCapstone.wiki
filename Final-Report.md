@@ -251,9 +251,6 @@ This request involved a clear form that reset the form (previously it did not co
 Additional adjustments, enabling the addition of players and cards, save games, and review games in the history panel. This pull request was 5 commits, changing 14 files. Keith DeMoura reviewed and Eli Cheek added two commits which updated the table column widths, and a change to the toString() for display name corrections. Yuko Takegoshi admin merged to master on 5/12.<br>
 ***
 ### Conclusions
-including lessons learned, design strengths, limitations and suggestions for future improvement
-- Each person should right a quick one paragraph conclusion so we have everyone's input. This can even be identical to the weekly discussion board from this week
-<br>
 Eli Cheek<br>
 This project has been one of the most interesting that I have worked on. I have never worked within a group before and having to discuss the project with everyone was a very different way to go about development. I had originally had the idea that this would be something that was done on mostly though google hangouts and possibly using Github. I have used google hangouts and I had a baseline idea of how Github worked, but had only ever worked on it my own. This was the first time I got to see what all was involved in loading new work and seeing these merge conflicts have to get resolved. The only thing I would change is that I wish we had more time to get everything going. I also feel that remotely trying to work on a project has some difficulties that could be fixed by seeing a physical person asking them questions. I am thankful that the group I was with worked well together and all contributed to make it work. Our group leader was also great at pointing us in the direction that we needed to go and also gave great suggestions on what tools could help complete our tasks. <br>
 

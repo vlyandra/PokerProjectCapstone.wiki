@@ -87,6 +87,34 @@ The application will be created using Java JDK 8.0 or higher and supports Linux 
 Entering the Users Cards
 In-order to enter the users hand. The end-user must use the jcombo box and enter the rank and suit he has and push the add button to add that card. The user can only add two cards at most. 
 Entering the Opponents Cards
+
+- Copied from user guide google doc (needs to be updated and more user friendly)
+Quick Start
+Double click the PokerCalculator.jar file to open and start the program
+Enter the cards in your hand
+Select and enter the flop, turn, and river cards
+Click the “Calculate” button to show win probabilities
+Click “New Hand” to reset and start entering cards for a new game
+
+Entering the User’s Cards 
+Using the drop down menus, select the card suit and card number for both cards in your hand.
+
+Entering your opponent’s cards
+Select the card suit and card numbers from the dropdown menus for each opponent.
+Entering Community Cards
+Using the dropdown menus, select the card suit and card numbers for the flop, turn, and river cards.
+Displaying the probability
+At any point, click “Calculate” to display your win probability.
+
+To Reset
+Click “New Game” to reset the state and save the previous game.
+
+Viewing History
+Click the “History” tab to view your past hands and results.
+
+Deleting Previous Hands
+In the “History” tab, select the game to delete and click “Delete.”
+
 ***
 ### Test Plan and Results
 

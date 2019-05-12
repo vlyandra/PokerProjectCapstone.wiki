@@ -143,8 +143,91 @@ These user test flows were developed during the design of the program. The first
 
 ***
 ### Development History
-Post Peer reviews here as these give our timelines of what happened
+Week 5 (Phase 1) Goals:<br>
+(Keith DeMoura- Tech Lead)<br>
+-Base calculations of probability<br>
+-Forming of a basic GUI<br>
+-String that produces name and number of the card within GUI<br>
+<br>
+The source code has been properly version controlled using GitHub. Pull Requests via GitHub are being used to notify all team members of changes to the program and require review before merging into the master branch. Since 17 April, we had 6 pull requests. All have been merged as of 4/21/19. <br>
+<br>
+The Github repository was started by Keith DeMoura and transferred to Yuko Takegoshi for administration. A series of initial commits included an initial Netbeans generated GUI (by Keith DeMoura, also later refactored by the same) and a HSQLDB database setup and connection (via JDBC) by Yuko Takegoshi.<br>
+<br>
+4/17/19. Yuko Takegoshi started the first pull request with a discussion on build management and using Maven as a build and dependency management tool. There were multiple discussions about IDE use as a part of this topic as well, including some Google Hangouts audio conversation on 12 April and 20 April. The PR was self-merged without review by Yuko Takegoshi using administrator privileges. 15 changes were made, most of which involved file structure changes to convert the original project to a Maven project. Outside of this first Pull Request, Yuko Takegoshi committed improvements to the JDBC database connections and a refactor to include a main driver class, as well as adding automated code style checking, JUnit unit testing, and improvements to the README to outline the project and development flow. <br>
+<br>
+4/20/19. Robert Edwards added files Card.java, Game.java, Hand.java, Player.java, Rank.java, Suit.java as Pull Request 3 (Pull Request 2 was a test). Yuko Takegoshi reviewed the files and requested changes to place the files in the directory /src/main/java/calculator, according to Maven structure conventions. The pull request was closed on 4/21.<br>
+<br>
+4/20/19. Thomas Corea added the scaffolding of probability algorithm class using Cards, Rank, and Suit classes. Yuko Takegoshi reviewed and directed the classes to be put in a package. The changes were added to the package calculator. The pull request was then successfully merged and closed.<br>
+<br>
+4/20/19. Eli Cheek reorganized the GUI to eliminate the generated code that had been created in Netbeans. There are still some repainting and resizing issues that need to be resolved. Files were also added to correct Main. Yuko Takegoshi reviewed and recommended a change to the import of StartCalculator.java.<br>
+<br>
+4/20/19. Google Hangouts Audio Meetup. A continuation of the IDE discussion was made here. A common IDE possibly needed to be determined to reduce the chance of errors with the integration with Maven (a software project management tool based on the Project Object Model (POM)). Although several team members have experience with Netbeans, Netbeans generated code does not build well in other environments, which caused issues amongst those who used other IDEs. The primary purpose of this meetup was continuity training of GitHub since several of the members of the team had little to no experience with GitHub. The discussion was led by Yuko Takegoshi.<br>
+<br>
+4/21/19. Robert Edwards added three files as a continuation of the classes added by Thomas Corea. The files added were Game.java, Hand.java, and Player.java. <br>
+<br>
+As of 4/21/19, the master branch contains 18 commits (including merge commits); the maven build succeeds, and all unit tests pass. However, checkstyle currently reports 1000+ style violation warnings. The creator of the Peer Review this week was Vanessa Redman, edited lightly for accuracy by Yuko Takegoshi.<br>
+<br>
+Week 6 (Phase 2) Goals (4/22/19 - 4/28/19): <br>
+In the original Project Plan, this was going to be for creating a separate Blackjack algorithm. Eventually this changed to continue to work on the poker algorithms and to get the database working. This was discussed in the Slack application which was the primary mode of communication for the team. All phases after Phase 1 included "working on coding issues". Some of the other goals with the week included expanding the GUI functionality, adding functionality to the database queries and integrate them into classes. The tech lead for Phase 2 was Robert Edwards. <br>
+<br>
+Summary of work for Phase 2: <br>
+Some members reporting getting compiling errors on 4/25. Keith DeMoura committed to work on the buttons for the GUI. Thomas Corea submitted a commit in GitHub on the "poker evaluation portion of the probability". On 4/26, Robert Edwards reported his progress on cleaning up the code in order to simplify additions to the GUI. Yuko Takegoshi reported on her intent to "expand the database connection class to wrap different kinds of SQL queries, and maybe start integrating them into classes that need them". Eli Cheek declared his goal of working on table sizing for the histories listing. Vanessa Redman assisted Thomas Corea in implementing the probability strategy based on a chart system. On 4/27, Thomas Corea reported creating the hand evaluation process with junit tests for each function, with the help of Vanessa Redman. A note was made by Yuko Takegoshi that error handling will have to be a revolving TODO. On 4/28, a resizing error was reported when running the program and adding a player.<br>
+<br>
+Pull Requests for Phase 2:<br>
+As explained in Peer Review 2, the source code has been properly version controlled using GitHub. Pull Requests via GitHub are being used to notify all team members of changes to the program and require review before merging into the master branch. There were 8 different Pull Requests submitted for Week 6.<br>
+<br>
+Pull Request Summaries:<br>
+4/25/19: Update PokerCalculator.java by Thomas Corea. <br>
+One commit was submitted to file PokerCalculator.java. Yuko Takegoshi conducted the initial review and made suggestions to using the Google Java Style Guide, brace style, and Javadoc comments. The pull request was closed on 4/27.<br>
+<br>
+4/27/19: Poker Game by Robert Edwards. <br>
+3 commits were submitted under this pull request, affecting a total of 54 files. Most of those file were the .jpg files of each card. Specifically, Robert "added a Deck class to simulate a deck of cards using a stack". A new GameMain class was also added to eventual merge with the current Game class. The game could now check for most poker hands, but additional checks needed to be created for a full house and straight flush. The line of code pointing to the the card directory was also needed as future change. Yuko Takegoshi acknowledged the additions but deferred review until after additional GUI functionality was implemented. The pull request was closed on 4/27.<br>
+<br>
+4/27/19: Edited GUI Frames by Keith DeMoura. <br>
+One commit was submitted, affecting 11 file changes. Corrections were made to the GUI frames, including adding authors, sizing, and formatting, with a note that alignment of the Welcome Screen would be needed in the future. Yuko Takegoshi reviewed and approved the changes, merging the changes to master on 4/27.<br>
+<br>
+4/27/19: Added SQL query wrappers to DBConnection by Yuko Takegoshi. <br>
+One commit was submitted, affecting 3 files. The changes included adding query wrappers to simplify executing SQL queries in the application. Specifically, these wrappers were for SELECT, INSERT, CREATE, UPDATE, and DELETE queries. The pull request was reviewed and approved by Eli Cheek. Yuko Takegoshi merged the changes with master on 4/28.<br>
+<br>
+4/27/19: Completed hand evaluation and testing completed by Thomas Corea. <br>
+This pull request consisted of 5 commits involving two file changes. The hand evaluation process was completed, which will help with accurate percentages after the addition of the ratio chart. The Junit tests were also included showing the evaluation process is functional and accurate. Yuko Takegoshi reviewed and conflicts were discussed. Corrections were made by Thomas Corea on 4/27 and he closed the pull request on 5/4.<br>
+<br>
+4/27/19: Patch 1, conflicts removed by Thomas Corea. <br>
+An additional pull request was completed for the conflict resolution needed from the previous pull request. This involved 4 commits, changing one file. Yuko Takegoshi reviewed and minor adjustments were made before it was merged with master on 4/28.<br>
+<br>
+4/27/19: GUI Sharpening by Eli Cheek. <br>
+3 commits were submitted, changing 5 files. The GUI was modified to have two panels. One of the panels were for static control buttons, and the other was changed for viewing. These were reviewed, approved, and merged to master by Yuko Takegoshi on 4/28.<br>
 
+4/28/19: GUI changes and Data saving by Eli Cheek. <br>
+One commit was submitted to change 3 files. The Calculator Panel was reworked. Adding additional players was restricted to Combobox. Modifications to the diary entry method were made to in order to convert table data into strings. Code was added to the database, with a note that additional coding was needed for populating the history. Yuko Takegoshi reviewed the request and merged to the master, with suggestions for future adjustments.<br>
+<br>
+Week 7 (Phase 3) Goals (4/29 - 5/5):<br>
+In the original project plan, Phase 3 was dedicated to putting everything together and dealing with editing issues. Vanessa Redman and Eli Cheek were co-Tech Leads for this phase because it was estimated the most work would be completed in this week. <br>
+<br>
+Summary of work for Phase 3:<br>
+On 5/1, Eli Cheek identified work needed in the probability section and the database. He also suggested a different layout manager, such as Spring. Thomas Corea declared working on "setting up the probability percentages of winning by using the poker odds chart" provided by Vanessa Redman. Yuko Takegoshi suggested working on error handling with friendly error messaging and options for the user to escape. <br>
+<br>
+A question was raised about database connections/error catching and how to handle errors in an integrated database by Robert Edwards. Yuko Takegoshi explained that potential for SQLExceptions, such as data type mismatch and database transaction issues. Additional suggestions were made about error logging for debugging. It was re-iterated that error handling was needed everywhere. Robert Edwards volunteered to add error checking to DBConnection and card selecting. He also suggested the addition of a text file detailing timestamp, exeception, and message. On 5/2, Robert Edwards updated the error handling discussion with a theory of using a Logger and file handler to print a log file for error checking. He was still working on an overwrite issue before submitting a pull request.<br>
+<br>
+Pull Requests for Phase 3:<br>
+Two pull requests were submitted for Week 7.<br>
+<br>
+5/1/19: Database Integration into Classes by Yuko Takegoshi.<br>
+4 commits were submitted, changing 9 files. Use of DbUtils was implemented for ease of use. Methods were added to Player, Game and Hand for getting and setting up the database. Additional modifications were made to update the code to style guide rules. Notes were made regarding missing functionality in places and the need for more testing and javadoc comments. Eli Cheek reviewed, approved, and merged the changes to master on 5/1.<br>
+<br>
+5/1/19: Basic Setup for Database Connections by Eli Cheek. <br>
+This pull request was made referencing the previous database integration pull request. All of the data types were changed to work with the database changes from the previous pull request. Changes were also made to the Comboboxes to hold the enumerations of the the rank and suit classes. Two methods were created to handle the writing and reading of the database: "Writing:PokerPanel.addDiaryEntry(), Reading:PokerHistory.addData()". Yuko Takegoshi reviewed and commented on some style conflicts, and suggested some modifications, such as using data structures and loops. There was concern about the number of lines of code and the need to potentially consolidate and simplify. This pull request is currently still open.<br>
+<br>
+5/2/19: Integration of PokerChart Class to be used with Poker Evaluator class by Thomas Corea.<br>
+This pull request includes 6 commits, changing 6 files. The PokerChart class has the most common poker odds in the game. "The poker calculator gets information from the user about its hand and community board and tries to then calculate the probability using outs, loss, and unknowns and turning it into a ratio and then converts that into a percentage which is our output. The Tostring method will have output, but must call calculations method to get it." Yuko Takegoshi reviewed the pull request and made some style suggestions as well as asked clarifying questions for additional adjustments that were necessary. A version conflict was also discovered, but later resolved. Yuko Takegoshi approved and merged to master on 5/9.<br>
+<br>
+Week 8 (Phase 4) Goals (5/6 - 5/12): This phase encompasses final testing before the submission of the finished projected. Thomas Corea was the tech lead for this phase. <br>
+Summary of work for Phase 4:<br>
+Robert Edwards worked on code to "actually read from the comboboxes and use the selections to point to a card" as well as created a PokerCalculator object for distinguishing hands. A review of previous pull requests was requested to guarantee that duplicate work was not being done. Discussions were started by Vanessa Redman on documentation requirements as well as Peer Review 3 and Final Report were created in the wiki portion of GitHub for shared and group editing capabilities. Required items were added to the Final Report as headers so as not to be forgotten. The details of the report was started by Vanessa Redman with early additions made by Keith DeMoura and Thomas Corea. Robert Edwards raised a questions about assigned values from the Comboboxes, which started a conversation about some possible conflicts with other classes.<br>
+<br>
+Pull Requests for Phase 4:<br>
+5/9/19: Correcting Straight Flush Logic by Yuko Takegoshi.<br>
+This pull request involves 1 commit, changing 2 files. The straight flush logic has been found to be incorrect. An error was found in which a straight and a flush was available, but not a straight flush.<br>
 ***
 ### Conclusions
 including lessons learned, design strengths, limitations and suggestions for future improvement

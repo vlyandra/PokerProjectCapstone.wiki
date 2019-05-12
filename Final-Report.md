@@ -97,6 +97,7 @@ Entity Relationship Model: <br>
 <br>
 This is the ERM of our teams design flow. The ERM displays how the different entities of the program communicate with each other.
 <br>
+<br>
 DB Model: <br>
 ![DB Model](https://imgur.com/C1nedcP)
 <br>

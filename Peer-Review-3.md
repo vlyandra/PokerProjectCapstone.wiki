@@ -97,3 +97,5 @@ This request involved a clear form that reset the form (previously it did not co
 <br>
 5/12/19:  Populate the history panel with games and game details by Yuko Takegoshi. <br>
 Additional adjustments, enabling the addition of players and cards, save games, and review games in the history panel.  This pull request was 5 commits, changing 14 files.  Keith DeMoura reviewed and Eli Cheek added two commits which updated the table column widths, and a change to the toString() for display name corrections.  Yuko Takegoshi admin merged to master on 5/12.<br>
+5/12/19:  Cleanup Calculator Panel by Yuko Takegoshi. <br>
+This pull request consisted on two commits, changing 5 files.  Adding and removing community cards was improved.  The probability calculator was made functional, and the added feature in which you can only save when all community cards have been selected (for reporting purposes) was added.<br>
